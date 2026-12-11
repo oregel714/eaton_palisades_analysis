@@ -1,1 +1,1 @@
-# social_fires
+# Analysis of Eaton and Palisades Fires
